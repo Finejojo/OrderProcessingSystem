@@ -1,0 +1,15 @@
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\OrderProcessing.Application.csproj.AssemblyReference.cache
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\OrderProcessing.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\OrderProcessing.Application.AssemblyInfoInputs.cache
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\OrderProcessing.Application.AssemblyInfo.cs
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\OrderProcessing.Application.csproj.CoreCompileInputs.cache
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\bin\Debug\net8.0\OrderProcessing.Application.deps.json
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\bin\Debug\net8.0\OrderProcessing.Application.dll
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\bin\Debug\net8.0\OrderProcessing.Application.pdb
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\bin\Debug\net8.0\OrderProcessing.Domain.dll
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\bin\Debug\net8.0\OrderProcessing.Domain.pdb
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\OrderPro.D38CDE08.Up2Date
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\OrderProcessing.Application.dll
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\refint\OrderProcessing.Application.dll
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\OrderProcessing.Application.pdb
+C:\Users\USER\OrderProcessingSystem\src\OrderProcessing.Application\obj\Debug\net8.0\ref\OrderProcessing.Application.dll
